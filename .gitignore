@@ -1,0 +1,49 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local databases and memory
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+chroma_db/
+
+# Logs
+logs/
+*.log
+
+# Generated research data
+data/
+
+# Generated evaluation reports
+evaluation/*_results.txt
+evaluation/final_evaluation_report.json
+evaluation/final_evaluation_report.md
+evaluation/multi_company_results.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated financial inspection outputs
+financial_metrics_structure.json
+sec_xbrl_result.json
+
+# Internal project documentation
+Project Design Document.docx

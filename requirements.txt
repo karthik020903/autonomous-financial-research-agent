@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+requests
+pandas
+yfinance
+google-genai
+langgraph
+langgraph-checkpoint-sqlite
+chromadb
